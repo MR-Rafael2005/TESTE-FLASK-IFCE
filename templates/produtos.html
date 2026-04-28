@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block title %}
+<title>Registrar Produto</title>
+{% endblock %}
+
+{% block content %}
+<h2 style="color: #e53935; text-align: center;">Cadastro de Produto</h2>
+<form method="post" action="/produtos" style="max-width: 400px; margin: 2rem auto; display: flex; flex-direction: column; gap: 1.5rem; background: #f8f8f8; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(34,34,34,0.08);">
+	<label for="codigo" style="font-weight: bold; color: #222;">Código:</label>
+	<input type="text" id="codigo" name="codigo" required style="padding: 0.8rem; border: 1px solid #ccc; border-radius: 4px;">
+
+	<label for="descricao" style="font-weight: bold; color: #222;">Descrição:</label>
+	<input type="text" id="descricao" name="descricao" required style="padding: 0.8rem; border: 1px solid #ccc; border-radius: 4px;">
+
+	<label for="preco" style="font-weight: bold; color: #222;">Preço:</label>
+	<input type="number" step="0.01" id="preco" name="preco" required style="padding: 0.8rem; border: 1px solid #ccc; border-radius: 4px;">
+
+	<button type="submit" style="background: #e53935; color: #fff; padding: 1rem; border: none; border-radius: 4px; font-weight: bold; cursor: pointer;">Registrar Produto</button>
+</form>
+{% endblock %}

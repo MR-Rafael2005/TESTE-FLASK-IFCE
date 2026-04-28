@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% block title %}
+    <title>Document</title>
+    {% endblock %}
+</head>
+
+<body style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background: #585858; height: 100vh;">
+    <nav style="background: #222; color: #fff; padding: 1rem 2rem; display: flex; align-items: center; justify-content: space-between;">
+        <a href="/">
+            <div style="font-weight: bold; font-size: 1.5rem; color: #e53935;">MeuSite</div>
+        </a>
+    </nav>
+    
+    <main style="min-height: 80vh; padding: 2rem;">
+        <div style="max-width: 900px; margin: 0 auto; border-radius: 8px; box-shadow: 0 2px 8px rgba(34,34,34,0.08); padding: 2rem;">
+            {% block content %}
+            SO DE TESTE E BASE
+            {% endblock %}
+        </div>
+    </main>
+    
+    <footer style="background: #222; color: #bbb; text-align: center; padding: 1rem 0; margin-top: 2rem;">
+        &copy; 2026 MeuSite. Todos os direitos reservados.
+    </footer>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block title %}
+<title>Menu Inicial</title>
+{% endblock %}
+
+{% block content %}
+<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2rem; min-height: 300px;">
+	<h2 style="color: #e53935;">Menu Principal</h2>
+	<div style="display: flex; gap: 2rem;">
+		<a href="/usuarios" style="background: #e53935; color: #fff; padding: 1.2rem 2.5rem; border-radius: 8px; text-decoration: none; font-weight: bold; box-shadow: 0 2px 6px rgba(34,34,34,0.08); transition: background 0.2s;">Usuários</a>
+		<a href="/produtos" style="background: #222; color: #fff; padding: 1.2rem 2.5rem; border-radius: 8px; text-decoration: none; font-weight: bold; box-shadow: 0 2px 6px rgba(34,34,34,0.08); transition: background 0.2s;">Produtos</a>
+		<a href="#fornecedores" style="background: #757575; color: #fff; padding: 1.2rem 2.5rem; border-radius: 8px; text-decoration: none; font-weight: bold; box-shadow: 0 2px 6px rgba(34,34,34,0.08); transition: background 0.2s;">Fornecedores</a>
+		<a href="#vendas" style="background: #b71c1c; color: #fff; padding: 1.2rem 2.5rem; border-radius: 8px; text-decoration: none; font-weight: bold; box-shadow: 0 2px 6px rgba(34,34,34,0.08); transition: background 0.2s;">Vendas</a>
+	</div>
+</div>
+{% endblock %}
